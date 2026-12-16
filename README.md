@@ -27,19 +27,6 @@ DevOps Engineer with **2.6 years of experience** (update this figure as appropri
 
 ## Technical Skills
 
-| Area | Technologies |
-|---|---|
-| Cloud | AWS EC2, VPC, S3, IAM, Elastic Load Balancing |
-| Version control | Git, GitHub |
-| CI/CD | Jenkins, GitHub Actions |
-| Containers | Docker, Docker Compose |
-| Orchestration | Kubernetes, Kind |
-| IaC | Terraform |
-| GitOps / Kubernetes tooling | Argo CD, Helm, Kustomize |
-| Monitoring | Prometheus, Grafana |
-| Security | SonarQube, Trivy |
-| Build | Maven |
-| Scripting / OS | Python, Bash, Linux |
 
 ## Featured Projects
 
