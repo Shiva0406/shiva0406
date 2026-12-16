@@ -217,20 +217,9 @@ I focus on practical, end-to-end projects that demonstrate real-world DevOps wor
 
 ## 🎯 Currently Learning
 
-- Advanced AWS Architecture.
-- Kubernetes Administration and Troubleshooting.
-- Terraform Modules and State Management.
-- Advanced CI/CD Pipeline Design.
-- DevSecOps and Container Security.
-- Prometheus, Grafana and Observability.
-
 ---
 
 ## 🏆 Certifications & Achievements
-
-- Add your completed AWS certifications here.
-- Add your completed Kubernetes certifications here.
-- Add relevant DevOps training and achievements here.
 
 ---
 
