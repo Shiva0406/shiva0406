@@ -51,7 +51,7 @@ I enjoy building automated deployment pipelines, managing containerized applicat
 <p align="center">
   <img src="https://skillicons.dev/icons?i=aws,azure,linux,bash,python,git,github,githubactions,jenkins&perline=9" />
   <br/>
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,helm,argocd,terraform,ansible,kustomize&perline=7" />
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,terraform,ansible&perline=7" />
   <br/>
   <img src="https://skillicons.dev/icons?i=prometheus,grafana,mysql,postgres,redis,maven,nginx&perline=7" />
 </p>
