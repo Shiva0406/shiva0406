@@ -46,7 +46,11 @@ I enjoy building automated deployment pipelines, managing containerized applicat
 **Current Focus:** Advanced AWS, Kubernetes, Terraform, CI/CD automation and production-grade DevOps practices.
 
 ---
+## 🛠️ Technical Skills
 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=aws,linux,bash,python,git,github,githubactions,jenkins,docker,kubernetes,terraform,ansible,argo,prometheus,grafana,mysql,postgres,maven,nginx&perline=10" />
+</p>
 ## 🛠️ Technical Skills
 
 ### ☁️ Cloud Platforms
