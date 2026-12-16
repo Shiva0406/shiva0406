@@ -1,15 +1,3 @@
-<!-- Replace the banner with another image if you prefer. -->
-<p align="center">
-  <img src="./assets/devops-banner.png" width="100%" alt="DevOps engineering workspace banner" />
-</p>
-
-<h1 align="center">Hi, I'm Shiva 👋</h1>
-<h3 align="center">DevOps Engineer | AWS Cloud | CI/CD | Kubernetes | Infrastructure Automation</h3>
-
-<p align="center">
-  <a href="https://github.com/Shiva0406">GitHub</a> ·
-  <a href="ADD_YOUR_LINKEDIN_URL">LinkedIn</a>
-</p>
 
 ## About Me
 
