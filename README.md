@@ -81,8 +81,6 @@ I enjoy building automated deployment pipelines, managing containerized applicat
 
 ## Featured Projects
 
-> Replace each placeholder with the URL of the corresponding public repository. Only list projects that you have built and can explain in an interview.
-
 | Project | What it demonstrates | Repository |
 |---|---|---|
 | AWS infrastructure with Terraform | VPC, EC2, reusable modules, environment-specific configuration | [Add repository URL](projects/projects-overview.md) |
