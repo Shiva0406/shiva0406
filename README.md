@@ -1,5 +1,3 @@
-
------------------------------------------------------------------------------------------------------------------------
 <!-- ========================================================= -->
 <!--                  DEVOPS ENGINEER PROFILE                  -->
 <!-- ========================================================= -->
@@ -54,52 +52,6 @@ I enjoy building automated deployment pipelines, managing containerized applicat
   <img src="https://skillicons.dev/icons?i=docker,kubernetes,terraform,ansible&perline=7" />
   <br/>
   <img src="https://skillicons.dev/icons?i=prometheus,grafana,mysql,postgres,redis,maven,nginx&perline=7" />
-</p>
-## 🛠️ Technical Skills
-
-### ☁️ Cloud Platforms
-<p>
-  <img src="https://skillicons.dev/icons?i=aws" alt="AWS"/>
-</p>
-
-### 🐧 Operating Systems & Scripting
-<p>
-  <img src="https://skillicons.dev/icons?i=linux,bash,python" alt="Linux Bash Python"/>
-</p>
-
-### 🔄 CI/CD & Version Control
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,githubactions,jenkins" alt="Git GitHub GitHub Actions Jenkins"/>
-</p>
-
-### 🐳 Containers & Orchestration
-<p>
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes" alt="Docker Kubernetes"/>
-</p>
-
-### 🏗️ Infrastructure as Code & Configuration Management
-<p>
-  <img src="https://skillicons.dev/icons?i=terraform,ansible" alt="Terraform Ansible"/>
-</p>
-
-### 🚀 GitOps & Deployment
-<p>
-  <img src="https://skillicons.dev/icons?i=argo" alt="Argo CD"/>
-</p>
-
-### 📊 Monitoring & Observability
-<p>
-  <img src="https://skillicons.dev/icons?i=prometheus,grafana" alt="Prometheus Grafana"/>
-</p>
-
-### 🗄️ Databases
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres" alt="MySQL PostgreSQL"/>
-</p>
-
-### 🧰 Build Tools & Other Technologies
-<p>
-  <img src="https://skillicons.dev/icons?i=maven,nginx,yaml" alt="Maven Nginx YAML"/>
 </p>
 
 ---
