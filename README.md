@@ -27,9 +27,9 @@
 
 ## 👨‍💻 About Me
 
-I'm a DevOps Engineer with **2.6 years of experience** and a strong interest in AWS Cloud, DevOps engineering, infrastructure automation and cloud-native technologies.
+I'm a DevOps Engineer with a strong interest in AWS Cloud, DevOps engineering, infrastructure automation, and cloud-native technologies.
 
-I enjoy building automated deployment pipelines, managing containerized applications, provisioning cloud infrastructure and implementing monitoring solutions.
+I enjoy building automated deployment pipelines, managing containerized applications, provisioning cloud infrastructure, and implementing monitoring and observability solutions.
 
 - ☁️ Working with AWS cloud infrastructure.
 - 🔄 Building CI/CD pipelines using Jenkins and GitHub Actions.
