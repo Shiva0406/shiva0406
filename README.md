@@ -4,7 +4,7 @@
 
 <!-- Replace this image with your uploaded banner -->
 <p align="center">
-  <img src="./assets/devops-banner.png" width="100%" alt="DevOps and AWS Cloud Banner"/>
+  <img src="./assets/devops-banner.png" width="100%" alt="DevOps and AWS Cloud Banner"/> 
 </p>
 
 <h1 align="center">Hi 👋, I'm a DevOps Engineer</h1>
