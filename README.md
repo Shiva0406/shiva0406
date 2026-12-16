@@ -49,7 +49,11 @@ I enjoy building automated deployment pipelines, managing containerized applicat
 ## 🛠️ Technical Skills
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=aws,linux,bash,python,git,github,githubactions,jenkins,docker,kubernetes,terraform,ansible,argo,prometheus,grafana,mysql,postgres,maven,nginx&perline=10" />
+  <img src="https://skillicons.dev/icons?i=aws,azure,linux,bash,python,git,github,githubactions,jenkins&perline=9" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,helm,terraform,ansible,argoCD,prometheus,grafana&perline=8" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,redis,maven,nginx&perline=8" />
 </p>
 ## 🛠️ Technical Skills
 
