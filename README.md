@@ -47,16 +47,6 @@ DevOps Engineer with **2.6 years of experience** (update this figure as appropri
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shiva0406&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
 </p>
 
-## Certifications
-
-See [certifications](certifications/certifications.md). Add only certifications you have actually earned, with verification links where available.
-
-## Connect
-
-- GitHub: https://github.com/Shiva0406
-- LinkedIn: ADD_YOUR_LINKEDIN_URL
-
-<p align="center"><strong>Automate thoughtfully. Deploy reliably. Monitor continuously.</strong></p>
 
 
 
