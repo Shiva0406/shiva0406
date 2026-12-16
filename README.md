@@ -130,6 +130,7 @@ I focus on practical, end-to-end projects that demonstrate real-world DevOps wor
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
 </p>
+
 ---
 
 <p align="center">
