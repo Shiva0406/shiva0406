@@ -16,7 +16,7 @@
 </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=750&lines=DevOps+Engineer+%7C+2.6+Years+Experience;Automating+Cloud+Infrastructure;Building+CI%2FCD+Pipelines;Docker+%7C+Kubernetes+%7C+Terraform;Monitoring+and+Observability" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=750&lines=DevOps+Engineer+%7C;Automating+Cloud+Infrastructure;Building+CI%2FCD+Pipelines;Docker+%7C+Kubernetes+%7C+Terraform;Monitoring+and+Observability" alt="Typing SVG"/>
 </p>
 
 <p align="center">
