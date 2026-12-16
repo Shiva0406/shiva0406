@@ -132,6 +132,19 @@ I focus on practical, end-to-end projects that demonstrate real-world DevOps wor
   </a>
 </p>
 
+
+---------
+## 🤝 Connect With Me
+
+<p align="left">
+  <a href="https://github.com/Shiva0406">
+    <img src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="YOUR_LINKEDIN_PROFILE_URL">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+</p>
 ---
 
 <p align="center">
