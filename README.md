@@ -1,21 +1,4 @@
 
-## About Me
-
-DevOps Engineer with **2.6 years of experience** (update this figure as appropriate) working with cloud infrastructure, automation, containerization and continuous delivery. Interested in building reliable deployment workflows, managing infrastructure as code and operating cloud-native applications.
-
-- Cloud: AWS (EC2, VPC, S3, IAM, load balancing)
-- CI/CD: Jenkins, GitHub Actions
-- Containers: Docker, Docker Compose
-- Orchestration: Kubernetes
-- Infrastructure as Code: Terraform
-- GitOps and packaging: Argo CD, Helm, Kustomize
-- Monitoring: Prometheus, Grafana
-- Scripting and OS: Bash, Python, Linux
-- Build and security tools: Maven, SonarQube, Trivy
-
-## Technical Skills
-
-
 ## Featured Projects
 
 > Replace each placeholder with the URL of the corresponding public repository. Only list projects that you have built and can explain in an interview.
