@@ -167,14 +167,6 @@ I focus on practical, end-to-end projects that demonstrate real-world DevOps wor
 
 ---
 
-## 🐍 Contribution Activity
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Shiva0406/Shiva0406/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake"/>
-</p>
-
----
-
 ## 🎯 Currently Learning
 
 ---
